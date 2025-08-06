@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Community Library</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search books...">
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="categories">
+            <h2>Categories</h2>
+            <div class="category-list">
+                <button class="category-btn active" data-category="all">All Books</button>
+                <button class="category-btn" data-category="fiction">Fiction</button>
+                <button class="category-btn" data-category="non-fiction">Non-Fiction</button>
+                <button class="category-btn" data-category="science">Science</button>
+                <button class="category-btn" data-category="history">History</button>
+            </div>
+        </section>
+
+        <section class="books">
+            <h2>Available Books</h2>
+            <div class="book-grid" id="bookGrid">
+                <!-- Books will be loaded here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="bookModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalTitle">Book Title</h2>
+            <div class="book-info">
+                <img id="modalCover" src="" alt="Book Cover">
+                <div>
+                    <p><strong>Author:</strong> <span id="modalAuthor"></span></p>
+                    <p><strong>Category:</strong> <span id="modalCategory"></span></p>
+                    <p><strong>Description:</strong> <span id="modalDescription"></span></p>
+                </div>
+            </div>
+            <div class="book-content" id="bookContent">
+                <!-- Book content will be shown  here -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h4>Thank you</h4>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
